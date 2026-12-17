@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "ButterFlack",
+  "version": "0.1.0",
+  "description": "Compila e salva le credenziali con ButterFlack.",
+  "permissions": ["activeTab", "nativeMessaging", "storage", "windows"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {
+    "default_title": "ButterFlack",
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [{
+    "resources": ["save_prompt.html", "save_prompt.js"],
+    "matches": ["http://*/*", "https://*/*"]
+  }],
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}

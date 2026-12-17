@@ -1,0 +1,25 @@
+{
+  "generator": "libargon2 + cryptography.AESGCM (independent of Dart)",
+  "password": "Synthetic test password — àè🔒",
+  "key_hex": "87adcb83a630b290537c72abfc3e8b0d5ab50b8bd51853439e28d2d55bea16d7",
+  "vault": {
+    "version": 1,
+    "groups": [
+      {
+        "name": "Personale",
+        "entries": [
+          {
+            "title": "Credenziale di prova",
+            "username": "test@example.invalid",
+            "password": "Synthetic secret, never a real password",
+            "url": "https://example.invalid",
+            "customFields": {
+              "Note": "Città 🔒"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "ciphertext_base64": "RkxQU1cBAAECAwQFBgcICQoLDA0ODwABAgMEBQYHCAkKCzvPyp3qxM3PP6zPkWZb0wUyfq86XMs/PVe4mDS0GNzdpXp4FZR10Zjeu8EBpGSao+RuUIK+MN3IuyULPqHIbPTlExS9bT4kxvZlGyfsgUG55aq2VBIo9yzzwxZSwR0V2ftYCoWp/tDGg4JwEtNjSCPCtwYHykjiTibBtbE44YTDx8ZxnF60mCPVmK3S3mwMfsEN7v1N7qEK8nik6RlRyRFCouopfeAvujl3Nh6g7I1khJPTS+jmKWGgeHpRXMMGxLnNNuKssib3znMm6lC15jZmb2uh0FZNUxlu0eiY2IVXyFNcOUuS1VbsN7NGTBa6eDWFVn01PEKHZgnlRIOTAZbXoYWSBnzl"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "butterflack-buttercup-importer",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "buttercup": "^7.7.1"
+  }
+}

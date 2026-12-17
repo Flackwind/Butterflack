@@ -1,0 +1,79 @@
+{
+  "input": {
+    "filename": "butterflack_0.1.0_amd64.deb",
+    "sha256": "290b39bec12d55752f652a9120635caa3b1eb4fdb9574e6687ffcce662b7ccef"
+  },
+  "libapp": {
+    "sha256": "7aa9e615d6ed8926f6306ffab624ef7e47da4d3ffaf4b171ef0cb9160dc1e27c",
+    "size": 6521736,
+    "dart": "3.13.0",
+    "architecture": "linux-x64"
+  },
+  "recovered_files": [
+    {
+      "path": "chrome_extension/popup.html",
+      "sha256": "6b50d17b71ac2b75a1eec261411a849b6e58bda5c9bfa2927e24d12ae204ecb0",
+      "matches_original": true
+    },
+    {
+      "path": "chrome_extension/manifest.json",
+      "sha256": "da266851dc02d7d148a87ac910cac6ac047a742dfceacaa559791545ded3def1",
+      "matches_original": true
+    },
+    {
+      "path": "chrome_extension/save_prompt.html",
+      "sha256": "7cbe2368bd0980f361e56083d4e48abf84df480b1e9ae6f661db858e9bd36fe5",
+      "matches_original": true
+    },
+    {
+      "path": "chrome_extension/save_prompt.js",
+      "sha256": "120da6f79fcf6c85230f99efd5173a913c4989758d381df743b7648d05faa941",
+      "matches_original": true
+    },
+    {
+      "path": "chrome_extension/popup.js",
+      "sha256": "777341906b9d23bb17e64d1a84c4431e3863fd6a1835710b6c67bb3ad2f442cb",
+      "matches_original": true
+    },
+    {
+      "path": "chrome_extension/content.js",
+      "sha256": "00b19fa321e43ad1287bd49237600e863568f2df0142117699f1eebb3fe06b69",
+      "matches_original": true
+    },
+    {
+      "path": "chrome_extension/background.js",
+      "sha256": "f3bf035eee9bd0b1f48c1b18dd4a0ed612cffbad629a633507c2764a3a05017b",
+      "matches_original": true
+    },
+    {
+      "path": "native_messaging/host.dart",
+      "sha256": "62623e9e1c261786fe4f088c856b00c76eba2f48a481f2884cbcc9a182c71341",
+      "matches_original": true
+    },
+    {
+      "path": "native_messaging/com.flpasswordmanager.bridge.json",
+      "sha256": "d83df5cba4c1d97cee1091b3a201228a149f0fd7546b2b8b780a803d39f83567",
+      "matches_original": true
+    },
+    {
+      "path": "scripts/install_browser_bridge.sh",
+      "sha256": "ec1327f0c0143a13d428bb7dba130ef1137109fd1d63c5b99bcc7ac76b2bceb9",
+      "matches_original": true
+    },
+    {
+      "path": "tools/package.json",
+      "sha256": "ab9e65a4fd3960a5a83ad6dbf9dc833f3762a13d1dc954561ca0ae83f750874a",
+      "matches_original": true
+    },
+    {
+      "path": "tools/import_buttercup.mjs",
+      "sha256": "7501ac992f8daa628ac7b7b5096f36436a04ee19e1bc0b9b6beda3c5055407c0",
+      "matches_original": true
+    },
+    {
+      "path": "tools/package-lock.json",
+      "sha256": "53919064d400152478a3d0e5bac55e18cc480267180c2467036db1c7fc13c229",
+      "matches_original": true
+    }
+  ]
+}

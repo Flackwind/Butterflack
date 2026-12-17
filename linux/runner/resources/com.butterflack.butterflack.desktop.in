@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ButterFlack
+Comment=Gestore di password offline
+Exec="@CMAKE_INSTALL_PREFIX@/@BINARY_NAME@"
+Icon=@CMAKE_INSTALL_PREFIX@/share/icons/hicolor/512x512/apps/@APPLICATION_ID@.png
+Terminal=false
+Categories=Utility;Security;
+StartupNotify=true
+StartupWMClass=@APPLICATION_ID@

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-01",
+  "flutter": "3.47.0",
+  "dart": "3.13.0",
+  "engine_revision": "5f77625673248ee5846fbcaf5d3e1a3878386fd7",
+  "engine_matches_original_bundle": true,
+  "flutter_analyze": "passed: no issues",
+  "flutter_test": {"passed": 17, "failed": 0, "skipped": 0},
+  "linux_dart_aot_release": "passed: libapp.so generated",
+  "native_messaging_host_compile": "passed: Dart executable generated",
+  "chrome_javascript_syntax": "passed: all recovered JavaScript files parse",
+  "linux_shell_syntax": "passed: build and recovered bridge installer",
+  "native_linux_runner_build": "attempted: blocked by missing CMake toolchain",
+  "windows_runner_build": "not run",
+  "android_runner_build": "not run",
+  "real_google_oauth_and_drive": "not run; HTTP requests simulated in tests",
+  "chrome_end_to_end": "not run; socket bridge tested separately",
+  "real_user_vaults": "not accessed; synthetic fixtures only",
+  "exact_original_source_recovery": false
+}
